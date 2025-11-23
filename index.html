@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RydeLuxury | Premium Cars</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">RydeLuxury</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#showcase">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#car-gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cars">Cars</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section id="showcase" class="d-flex align-items-center justify-content-center text-center">
+        <div class="bg-dark bg-opacity-50 p-4 rounded">
+            <h1 class="display-3 fw-bold">Drive Your Dream Car Today</h1>
+            <p>Luxury • Performance • Innovation</p>
+            <a href="#cars" class="btn btn-primary btn-lg mt-3">Explore Cars</a>
+        </div>
+    </section>
+
+    
+    <section id="car-gallery" class="my-5">
+        <div class="container">
+            <h2 class="text-center fw-bold text-white mb-4">Car Gallery</h2>
+
+            <div id="carGalleryCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1600&q=80"
+                             class="d-block w-100 gallery-img">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923709605/front-left-side-47.jpg?imwidth=420&impolicy=resize"
+                             class="d-block w-100 gallery-img">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://di-uploads-pod28.dealerinspire.com/lucassmithcdjr/uploads/2024/02/Trim_levels.jpg"
+                             class="d-block w-100 gallery-img">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://media.ed.edmunds-media.com/honda/civic/2026/oem/2026_honda_civic_sedan_si_fq_oem_1_1280.jpg"
+                             class="d-block w-100 gallery-img">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="https://cdn.motor1.com/images/mgl/pb309v/s1/2025-nissan-patrol.jpg"
+                             class="d-block w-100 gallery-img">
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carGalleryCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carGalleryCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="container mb-5">
+        <div class="text-center my-4">
+            <h2 id="cars" class="fw-bold text-white">Featured Cars</h2>
+            <p class="text-light">Top picks from our premium collection</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card shadow car-card">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80">
+                    <div class="card-body">
+                        <h5 class="card-title">Mustang GT</h5>
+                        <p class="card-text">V8 performance with iconic styling.</p>
+                        <a href="#" class="btn btn-dark w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow car-card">
+                    <img src="https://mediapool.bmwgroup.com/cache/P9/202010/P90403620/P90403620-bmw-m4-competition-x-kith-10-2020-2002px.jpg">
+                    <div class="card-body">
+                        <h5 class="card-title">BMW M4</h5>
+                        <p class="card-text">Luxury and precision engineering at its finest.</p>
+                        <a href="#" class="btn btn-dark w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow car-card">
+                    <img src="https://imgcdnblog.carmudi.com.ph/wp-content/uploads/2023/06/08103830/land-rover-range-rover-sport-sv-edition-one.png">
+                    <div class="card-body">
+                        <h5 class="card-title">Range Rover Sport</h5>
+                        <p class="card-text">Unmatched comfort and power for every terrain.</p>
+                        <a href="#" class="btn btn-dark w-100">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="about" class="container my-5">
+        <div class="text-center">
+            <h2 class="fw-bold text-white">About Us</h2>
+            <p class="mt-3 text-light">
+                RydeLuxury delivers premium cars with unmatched craftsmanship, performance, and reliability.
+                We help you find the perfect car tailored for luxury, power, and style.
+            </p>
+        </div>
+    </section>
+
+
+    <footer id="footer" class="text-center text-light py-4">
+        <p class="mb-0">© 2025 RydeLuxury Motors. All rights reserved.</p>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
