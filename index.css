@@ -15,7 +15,7 @@ body {
 }
 
 
-#showcase {
+#hero {
     height: 85vh;
     display: flex;
     align-items: center;
@@ -23,15 +23,10 @@ body {
 }
 
 
-#car-gallery {
-    margin-top: 100px;
-}
-
 .gallery-img {
+    height: 700px;
+    object-fit: cover;
     width: 100%;
-    height: 700px;   
-    object-fit: cover;  
-    object-position: center; 
     border-radius: 10px;
 }
 
@@ -40,7 +35,6 @@ body {
     border-radius: 12px;
     overflow: hidden;
 }
-
 
 #footer {
     background: rgba(0, 0, 0, 0.7);
